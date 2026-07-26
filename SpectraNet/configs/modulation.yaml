@@ -1,0 +1,21 @@
+dataset:
+
+  root: data/raw/RML2018.01A
+
+training:
+
+  epochs: 40
+
+  batch_size: 256
+
+  lr: 0.001
+
+  weight_decay: 0.0001
+
+model:
+
+  name: ResNet1D
+
+  dropout: 0.4
+
+device: cuda
